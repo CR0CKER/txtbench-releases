@@ -31,7 +31,7 @@ txtbench is made for GNOME and also runs on other desktops. It has been in use o
 
 ## Start
 
-Open txtbench: a Welcome draft shows how it works. To work with Claude, open a draft and click the robot at the top right, then **Start Claude here**. Or tell Claude in any Claude Code session to open a draft in txtbench.
+Open txtbench: a Welcome draft shows how it works. To work with Claude, open a draft and click the robot at the top right, then **Start Claude here**. Or tell Claude in any Claude Code session to open a draft in txtbench. Already have a chat open? Click the robot, then **Copy Instructions**, and paste them into that chat.
 
 ## Update
 
